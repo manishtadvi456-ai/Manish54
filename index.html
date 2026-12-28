@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>CSS Animations Example 2</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      margin: 20px;
+    }
+
+    .a {
+      font-size: 40px;
+      text-align: center;
+      font-weight: bold;
+      color: #090;
+      padding-bottom: 5px;
+    }
+
+    .b {
+      font-size: 17px;
+      font-weight: bold;
+      text-align: center;
+      padding-bottom: 16px;
+    }
+
+    h2 {
+      width: 550px;
+      max-width: 100%;
+      padding: 8px 12px;
+      margin: 10px 0;
+      background-color: rgb(255, 210, 85);
+      animation-name: text;
+      animation-duration: 4s;
+      animation-iteration-count: infinite;
+    }
+
+    #one {
+      animation-timing-function: ease;
+    }
+
+    #two {
+      animation-name: color;
+      animation-duration: 10s;
+      animation-delay: 2s;
+    }
+
+    #three {
+      animation-name: color;
+      animation-duration: 2s;
+      animation-iteration-count: infinite;
+    }
+
+    #four {
+      animation-direction: reverse;
+    }
+
+    #five {
+      animation-direction: alternate-reverse;
+    }
+
+    @keyframes text {
+      from {
+        margin-left: 100%;
+      }
+      to {
+        margin-left: 0%;
+      }
+    }
+
+    @keyframes color {
+      from {
+        background-color: red;
+      }
+      to {
+        background-color: green;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="a">Welcome to NIMI</div>
+  <div class="b">Online Books Portal</div>
+
+  <h2 id="one">Ease timing function demo</h2>
+  <h2 id="two">Animation delay demo</h2>
+  <h2 id="three">Infinite color transition demo</h2>
+  <h2 id="four">Reverse direction demo</h2>
+  <h2 id="five">Alternate-reverse direction demo</h2>
+
+</body>
+</html>
